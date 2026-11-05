@@ -1,0 +1,12 @@
+{% extends "layout2.html" %}
+{% block content %}
+
+{% for post in posts%}
+
+<h1> {{ post.name}} </h1>
+<h2> {{ post.mobile}} </h2>
+<h2> {{ post.country}} </h2>
+
+{% endfor %}
+
+{% endblock content%}
